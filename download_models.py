@@ -10,7 +10,7 @@ def download_models():
 
     print("\nDownloading MiDaS model...")
     midas = torch.hub.load("intel-isl/MiDaS", "MiDaS_small", pretrained=True)
-    torch.onnx.export(midas, (dummy_input,), 'models/midas_small.onnx')
+    torch.onnx.export(midas, (dummy_input,), 'models/midas_small_v3.onnx')
     print("MiDaS model downloaded and converted to ONNX")
 
 if __name__ == "__main__":
